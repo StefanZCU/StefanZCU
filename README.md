@@ -1,44 +1,66 @@
-<div id="header" align="center">
-  <picture><img src = "https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width = 100px></picture>
-</div>
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Stefan Zhivkov — Building useful software. Web applications, native iOS, and automation." width="100%" />
+</p>
 
+<p align="center">
+  <strong>Independent software developer based in Bulgaria.</strong><br />
+  I build web applications, native iPhone apps, and tools that make everyday work simpler.
+</p>
 
---- 
+<p align="center">
+  <a href="https://www.linkedin.com/in/stefanzcu/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/StefanZCU?tab=repositories">Public repositories</a>
+</p>
 
-<div align="center">
-<br>
-:man_technologist: <strong>About Me:<strong/>
+## What I'm building
 
-:telescope: I'm currently learning ASP.NET and Cyber Secuirty/Ethical Hacking.
+My focus is practical software: turning a real workflow into a product, connecting the services it needs, and refining the experience through use.
 
-:zap: Motivated, hard-working, and disciplined.
+| Project | Focus |
+| --- | --- |
+| **STFN** · Private project | A native iPhone app bringing tasks, calendars, saved places, recipes, and everyday tools into one place. Built with **SwiftUI**, including a laundry timer with **Live Activities**. |
+| **Business applications** · Private client work | Web and mobile tools for staff and clients, with an emphasis on clear workflows and less repeated administration. |
+| **Smeni** · Private prototype | A shift-exchange application connecting team rosters, compatible offers, and confirmations. Built with **JavaScript**, **Node.js**, and **PostgreSQL**. |
 
-<div/>
-	
-<div>
-<br>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-:hammer_and_wrench: <strong>Languages and tools:<strong/>
-<br>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="CSharp" alt="CSharp" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" title="MSSQL" alt="MSSQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.cdnlogo.com/logos/h/84/html.svg" title="HTML5" alt="HTML5" width="40" height="40"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/CSS3_logo.svg/800px-CSS3_logo.svg.png" title="CSS3" alt="CSS3" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/visualstudio/visualstudio-plain.svg" title="Visual Studio" alt="Visual Studio" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.cdnlogo.com/logos/v/82/visual-studio-code.svg" title="Visual Studio Code" alt="Visual Studio Code" width="40" height="40"/>&nbsp;
-</div>
+## Selected public work
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
+### [Freedom ↗](https://github.com/StefanZCU/Freedom)
 
-### :fire: My Stats:
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=stefanzcu&theme=dark&background=000000)](https://git.io/streak-stats)
+A service marketplace connecting clients with workers. Includes job listings, worker profiles, role-based access, and an admin approval workflow.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=stefanzcu&layout=compact&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40)](https://github.com/anuraghazra/github-readme-stats)
+**C# · ASP.NET Core MVC · Entity Framework Core · SQL Server · Bootstrap**
 
-[![Leetcode Stats](https://leetcard.jacoblin.cool/StefanZCU?theme=nord&width=500&height=194)](https://leetcode.com/StefanZCU)
+### [Freedom Support Bot ↗](https://github.com/StefanZCU/FreedomSupportBot)
 
-<br>
-<div>
-<img src="https://github-profile-trophy.vercel.app/?username=stefanzcu&theme=juicyfresh&no-bg=true" />
-</div>
+A Telegram support bot with context-aware AI replies, persistent conversation history, and a configurable support persona and FAQ.
+
+**C# · ASP.NET Core · Entity Framework Core · Telegram Bot API · OpenAI API**
+
+## Tools I work with
+
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, ASP.NET Core, Entity Framework Core, Node.js |
+| Web | JavaScript, HTML, CSS, Bootstrap |
+| Apple platforms | Swift, SwiftUI, Live Activities |
+| Data & integrations | SQL Server, PostgreSQL, REST APIs, Google integrations |
+
+<details>
+<summary><strong>Foundations &amp; practice</strong></summary>
+
+My earlier work includes C# and frontend coursework, plus algorithm practice:
+
+- [SoftUni C#](https://github.com/StefanZCU/SoftUni-CSharp)
+- [SoftUni JavaScript & Frontend](https://github.com/StefanZCU/SoftUni-JS-Front-End)
+- [LeetCode: Easy](https://github.com/StefanZCU/LeetCode-Easy) · [Medium](https://github.com/StefanZCU/LeetCode-Medium)
+- [HackerRank](https://github.com/StefanZCU/HackerRank)
+
+</details>
+
+---
+
+<p align="center">
+  <strong>Have a workflow that could work better?</strong><br />
+  <a href="https://www.linkedin.com/in/stefanzcu/">Let's talk on LinkedIn.</a>
+</p>

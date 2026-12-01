@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Stefan Zhivkov — Building useful software.</title>
+  <desc id="desc">A navy and mint profile banner for a developer working across web, native iOS, and automation.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d31"/><stop offset="1" stop-color="#090f1d"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#67e8c1"/><stop offset="1" stop-color="#76b7ff"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#90acd0" stroke-opacity=".065"/></pattern>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <path d="M0 338H1280" stroke="url(#accent)" stroke-width="2" opacity=".8"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="54" y="46" width="42" height="32" rx="8" fill="#67e8c1"/>
+    <text x="75" y="68" text-anchor="middle" fill="#0b1523" font-size="16" font-weight="800">SZ</text>
+    <text x="112" y="68" fill="#9db0c9" font-size="13" font-weight="600" letter-spacing="2.5">SOFTWARE DEVELOPER</text>
+    <text x="54" y="145" fill="#f2f6fc" font-size="54" font-weight="750" letter-spacing="-2">Stefan Zhivkov</text>
+    <text x="54" y="203" fill="#67e8c1" font-size="34" font-weight="600" letter-spacing="-.8">Building useful software.</text>
+    <text x="56" y="262" fill="#a8b8ce" font-size="16" letter-spacing="1.5">WEB APPLICATIONS  /  NATIVE iOS  /  AUTOMATION</text>
+    <g transform="translate(860 48)">
+      <rect x="0" y="0" width="330" height="216" rx="14" fill="#152237" stroke="#31415a"/>
+      <path d="M0 38H330" stroke="#31415a"/>
+      <circle cx="20" cy="19" r="4" fill="#67e8c1"/><circle cx="35" cy="19" r="4" fill="#53647b"/><circle cx="50" cy="19" r="4" fill="#53647b"/>
+      <rect x="23" y="61" width="108" height="7" rx="3.5" fill="#7088a6"/>
+      <rect x="23" y="82" width="172" height="13" rx="4" fill="#d3e2f4"/>
+      <rect x="23" y="112" width="178" height="62" rx="8" fill="#20354b"/>
+      <path d="m40 153 28-17 28 8 29-19 27 7 28-10" fill="none" stroke="#67e8c1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="23" y="190" width="104" height="5" rx="2.5" fill="#536d8d"/>
+      <rect x="218" y="72" width="139" height="201" rx="20" fill="#0c1525" stroke="#5d7698" stroke-width="2"/>
+      <rect x="258" y="82" width="59" height="7" rx="3.5" fill="#263951"/>
+      <rect x="234" y="108" width="60" height="7" rx="3.5" fill="#d3e2f4"/>
+      <rect x="234" y="132" width="107" height="36" rx="8" fill="#203b45"/>
+      <circle cx="250" cy="150" r="6" fill="#67e8c1"/>
+      <path d="m247 150 2 2 4-4" fill="none" stroke="#10262a" stroke-width="1.5"/>
+      <rect x="264" y="147" width="61" height="5" rx="2.5" fill="#9bc5bd"/>
+      <rect x="234" y="178" width="107" height="36" rx="8" fill="#1e2d43"/>
+      <circle cx="250" cy="196" r="6" fill="#76b7ff"/>
+      <rect x="264" y="193" width="48" height="5" rx="2.5" fill="#829fbe"/>
+      <rect x="234" y="225" width="107" height="27" rx="8" fill="#67e8c1"/>
+      <path d="M281 238h14m-5-5 5 5-5 5" fill="none" stroke="#10262a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
