@@ -19,7 +19,7 @@ My focus is practical software: turning a real workflow into a product, connecti
 
 | Project | Focus |
 | --- | --- |
-| **STFN** · Private project | A native iPhone app bringing tasks, calendars, saved places, recipes, and everyday tools into one place. Built with **SwiftUI**, including a laundry timer with **Live Activities**. |
+| **STFN** · Private project | A native iPhone app I designed and built for myself, tailored to my routines, priorities, and the way I work. It connects the tools and services I rely on through custom workflows that evolve with my needs. Built with **SwiftUI**. |
 | **Business applications** · Private client work | Web and mobile tools for staff and clients, with an emphasis on clear workflows and less repeated administration. |
 | **Smeni** · Private prototype | A shift-exchange application connecting team rosters, compatible offers, and confirmations. Built with **JavaScript**, **Node.js**, and **PostgreSQL**. |
 
